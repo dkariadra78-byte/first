@@ -6,7 +6,7 @@ import ContactPage from './pages/ContactPage';
 
 function App() {
   return (
-    <div>
+    <div className='bg-red-500'>
       <nav>
         <Link to="/">Accueil</Link> |{' '}
         <Link to="/about">À propos</Link> |{' '}
